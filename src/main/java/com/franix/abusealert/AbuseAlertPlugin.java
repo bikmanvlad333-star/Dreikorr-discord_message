@@ -110,7 +110,7 @@ public class AbuseAlertPlugin extends JavaPlugin implements Listener {
             return;
         }
 
-        if (event.getClick() == ClickType.CREATIVE || event.getClick() == ClickType.CREATIVE_SWAP) {
+        if (event.getClick() == ClickType.CREATIVE) {
             session.addItem(item.getType(), item.getAmount());
         }
     }
