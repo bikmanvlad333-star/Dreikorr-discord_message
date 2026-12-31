@@ -1,0 +1,17 @@
+name: Dreikorr-discord_message
+version: ${project.version}
+main: com.franix.abusealert.AbuseAlertPlugin
+api-version: '1.21'
+author: Franix
+description: Отслеживание злоупотреблений администраторов креативом
+
+permissions:
+  abusealert.track:
+    description: Разрешение для отслеживания злоупотреблений
+    default: op
+
+commands:
+  abusealert:
+    description: Команды плагина AbuseAlert
+    usage: /<command> reload
+    permission: abusealert.admin
