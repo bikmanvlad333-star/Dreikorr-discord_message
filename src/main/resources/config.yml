@@ -1,0 +1,14 @@
+# Discord Webhook URL
+discord-webhook-url: "https://discord.com/api/webhooks/YOUR_WEBHOOK_ID/YOUR_WEBHOOK_TOKEN"
+
+# Разрешение для отслеживания игроков
+tracked-permission: "abusealert.track"
+
+# Минимальное количество предметов для отправки отчета
+min-items-to-report: 10
+
+# Игнорируемые предметы (не будут учитываться в отчете)
+ignored-items:
+  - "AIR"
+  - "DIRT"
+  - "STONE"
